@@ -7,6 +7,7 @@
    errors: {
      firstname: 'Firstname is required',
      email: 'Email is required'
-   }
+   },
+   success: false
 }
 `
